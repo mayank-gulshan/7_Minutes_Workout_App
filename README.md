@@ -59,7 +59,9 @@ https://drive.google.com/file/d/1BptJ14i6zn_B3BhS3mXFA82iXx0nyG0i/view?usp=drive
 
 ## 📸 Screenshots
 
-| <img src="Screenshot_20260531_180719" width="250"> | <img src="Screenshots_20260531_180723.jpg" width="250"> | <img src="Screenshot_20260531_180728.jpg" width="250"> |
+| <img src="Screenshot_20260531_180719" width="250">|
+| <img src="Screenshots_20260531_180723.jpg" width="250"> |
+|<img src="Screenshot_20260531_180728.jpg" width="250"> |
 
 
 ---
